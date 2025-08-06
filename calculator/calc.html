@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>calculator</title>
+    <style>
+     body{
+        background-color: white;
+        font-family: Arial,sans-serif;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+     }
+     .calculator{
+        background-color:white;
+        border-radius: 10px;
+        box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+        padding: 20px;
+        width: 300px;
+     }
+     .display{
+        height: 60px;
+        background-color: #222;
+        color: white;
+        font-size: 24px;
+        text-align: right;
+        padding: 10px;
+        border-radius: 5px;
+        margin-bottom: 20px;
+        overflow: hidden;
+     }
+     .buttons{
+        display: grid;
+        grid-template-columns: repeat(4,1fr);
+        gap: 10px;
+     }
+     .buttons button{
+        padding: 20px;
+        font-size: 18px;
+        border: none;
+        border-radius: 5px;
+        background-color:orange ;
+        cursor: pointer;
+        transition: 0.3s;
+     }
+     .buttons button:hover{
+        background-color: #ccc;
+     }
+     .operator{
+        background-color:black ;
+        color:white ;
+     }
+     .equal{
+        background-color: orange;
+        color:white;
+     }
+    </style>
+</head>
+<body>
+    <div class="calculator">
+        <div class="display" id="display">0</div>
+        <div class="buttons">
+            <button>7</button>
+            <button>8</button>
+            <button>9</button>
+            <button class="operator">/</button>
+
+            <button>4</button>
+            <button>5</button>
+            <button>6</button>
+            <button class="operator">*</button>
+
+            <button>1</button>
+            <button>2</button>
+            <button>3</button>
+            <button class="operator">-</button>
+
+            <button>0</button>
+            <button>.</button>
+            <button class="equal">=</button>
+            <button class="operator">+</button>
+            </div>
+      </div>
+
+            
+
+</body>
+</html>
